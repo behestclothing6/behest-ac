@@ -1,0 +1,6 @@
+app_name = "behest_ac"
+app_title = "Behest AC"
+app_publisher = "Behest"
+app_description = "BEHEST AC Job Card"
+app_email = "admin@example.com"
+app_license = "mit"

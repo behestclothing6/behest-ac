@@ -1,0 +1,391 @@
+{
+ "creation": "2027-01-01 00:00:00",
+ "modified": "2027-01-01 00:00:00",
+ "owner": "Administrator",
+ "modified_by": "Administrator",
+ "module": "Behest AC",
+ "doctype": "DocType",
+ "name": "Behest Job Card",
+ "engine": "InnoDB",
+ "naming_rule": "By script",
+ "track_changes": 1,
+ "title_field": "party_name",
+ "search_fields": "party_name,jobber_name,d_no",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "field_order": [
+  "job_no",
+  "job_date",
+  "party_name",
+  "jobber_name",
+  "c1",
+  "d_no",
+  "bill_no",
+  "bill_date",
+  "brand",
+  "status",
+  "b_fab",
+  "total_meter",
+  "c2",
+  "cutting_average",
+  "c3",
+  "colours",
+  "b_r_",
+  "r_s",
+  "r_m",
+  "r_l",
+  "r_xl",
+  "c_r_a",
+  "r_2xl",
+  "r_3xl",
+  "r_4xl",
+  "ratio_total",
+  "b_q_",
+  "q_s",
+  "q_m",
+  "q_l",
+  "q_xl",
+  "c_q_a",
+  "q_2xl",
+  "q_3xl",
+  "q_4xl",
+  "total_qty",
+  "b_note",
+  "note",
+  "front_design",
+  "back_design",
+  "pocket_design",
+  "collar_design",
+  "sleeve_design",
+  "button_design",
+  "c4",
+  "design_image",
+  "b_job",
+  "jobwork_by",
+  "washing_by",
+  "gaaj_by",
+  "press_by"
+ ],
+ "fields": [
+  {
+   "fieldname": "job_no",
+   "label": "Job No",
+   "fieldtype": "Int",
+   "unique": 1,
+   "in_list_view": 1,
+   "no_copy": 1,
+   "description": "Blank = next number"
+  },
+  {
+   "fieldname": "job_date",
+   "label": "Date",
+   "fieldtype": "Date",
+   "reqd": 1,
+   "default": "Today",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "party_name",
+   "label": "Party Name",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "in_global_search": 1
+  },
+  {
+   "fieldname": "jobber_name",
+   "label": "Jobber Name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "in_global_search": 1
+  },
+  {
+   "fieldname": "c1",
+   "label": "",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "d_no",
+   "label": "D. No",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "in_global_search": 1
+  },
+  {
+   "fieldname": "bill_no",
+   "label": "Bill No",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "bill_date",
+   "label": "Bill Date",
+   "fieldtype": "Date"
+  },
+  {
+   "fieldname": "brand",
+   "label": "Brand",
+   "fieldtype": "Data",
+   "default": "BEHEST"
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Open\nCutting\nStitching\nScreening\nWashing\nGaaj Button\nPressing\nQuality Check\nReady\nCancelled",
+   "default": "Open",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "b_fab",
+   "label": "Fabric",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "total_meter",
+   "label": "Total Mtr",
+   "fieldtype": "Float",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "c2",
+   "label": "",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cutting_average",
+   "label": "Cutting Average",
+   "fieldtype": "Float",
+   "read_only": 1,
+   "precision": "3"
+  },
+  {
+   "fieldname": "c3",
+   "label": "",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "colours",
+   "label": "Colours",
+   "fieldtype": "Small Text"
+  },
+  {
+   "fieldname": "b_r_",
+   "label": "Cutting Ratio",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "r_s",
+   "label": "S",
+   "fieldtype": "Int",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "r_m",
+   "label": "M",
+   "fieldtype": "Int",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "r_l",
+   "label": "L",
+   "fieldtype": "Int",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "r_xl",
+   "label": "XL",
+   "fieldtype": "Int",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "c_r_a",
+   "label": "",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "r_2xl",
+   "label": "2XL",
+   "fieldtype": "Int",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "r_3xl",
+   "label": "3XL",
+   "fieldtype": "Int",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "r_4xl",
+   "label": "4XL",
+   "fieldtype": "Int",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "ratio_total",
+   "label": "Ratio Total",
+   "fieldtype": "Int",
+   "read_only": 1
+  },
+  {
+   "fieldname": "b_q_",
+   "label": "Actual Cut Pieces",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "q_s",
+   "label": "S",
+   "fieldtype": "Int",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "q_m",
+   "label": "M",
+   "fieldtype": "Int",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "q_l",
+   "label": "L",
+   "fieldtype": "Int",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "q_xl",
+   "label": "XL",
+   "fieldtype": "Int",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "c_q_a",
+   "label": "",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "q_2xl",
+   "label": "2XL",
+   "fieldtype": "Int",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "q_3xl",
+   "label": "3XL",
+   "fieldtype": "Int",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "q_4xl",
+   "label": "4XL",
+   "fieldtype": "Int",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "total_qty",
+   "label": "Total Quantity",
+   "fieldtype": "Int",
+   "read_only": 1
+  },
+  {
+   "fieldname": "b_note",
+   "label": "Design",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "note",
+   "label": "Note",
+   "fieldtype": "Small Text"
+  },
+  {
+   "fieldname": "front_design",
+   "label": "Front Design",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "back_design",
+   "label": "Back Design",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "pocket_design",
+   "label": "Pocket Design",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "collar_design",
+   "label": "Collar Design",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "sleeve_design",
+   "label": "Sleeve Design",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "button_design",
+   "label": "Button Details",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "c4",
+   "label": "",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "design_image",
+   "label": "Design Photo",
+   "fieldtype": "Attach Image"
+  },
+  {
+   "fieldname": "b_job",
+   "label": "Job Work",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "jobwork_by",
+   "label": "Jobwork By",
+   "fieldtype": "Small Text"
+  },
+  {
+   "fieldname": "washing_by",
+   "label": "Washing By",
+   "fieldtype": "Small Text"
+  },
+  {
+   "fieldname": "gaaj_by",
+   "label": "Gaaj Button",
+   "fieldtype": "Small Text"
+  },
+  {
+   "fieldname": "press_by",
+   "label": "Press By",
+   "fieldtype": "Small Text"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "print": 1,
+   "email": 1,
+   "export": 1,
+   "report": 1,
+   "share": 1
+  },
+  {
+   "role": "Manufacturing User",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "print": 1,
+   "email": 1,
+   "export": 1,
+   "report": 1,
+   "share": 1
+  }
+ ]
+}
